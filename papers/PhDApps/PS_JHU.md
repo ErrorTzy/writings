@@ -1,6 +1,6 @@
 ---
 title: Personal Statement
-subtitle: UMich - Philosophy Ph.D. program
+subtitle:
 author: Zongyuan(Scott) Tang
 date:
 institute:
