@@ -10,6 +10,7 @@ toc-title: catalog
 reference-section-title: References
 mainfont: FreeSerif
 CJKmainfont: Noto Serif CJK SC
+geometry: margin=1in
 include-before:
 header-includes:
   - \usepackage{enumitem}

@@ -1,3 +1,11 @@
+---
+title: Statement of Purpose
+author: Zongyuan(Scott) Tang
+mainfont: FreeSerif
+CJKmainfont: Noto Serif CJK SC
+geometry: margin=1in
+---
+
 **Areas of Interest:** My primary interests are in the philosophy of language and mind, particularly metasemantics and mental content. Specifically, I am interested in what warrants attributing meaning, representations and misrepresentations, and how such attributions relate to both physical mechanisms and first person introspection. I also have a strong interest in metaphysics, esp. metametaphysics, ontological commitment, and non-causal/scientific explanation, as well as philosophical logic, particularly logical monism vs. pluralism. I hope to pursue these interests along with the interpretability and alignment of LLMs.
 
 (I will change the content here a bit based on the faulty of the department I apply to.)

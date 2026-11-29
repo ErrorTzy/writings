@@ -1,5 +1,5 @@
 ---
-title: "Academic Statement of Purpose"
+title: Personal Statement
 subtitle: UMich - Philosophy Ph.D. program
 author: Zongyuan(Scott) Tang
 date:
@@ -10,6 +10,7 @@ toc-title: catalog
 reference-section-title: References
 mainfont: FreeSerif
 CJKmainfont: Noto Serif CJK SC
+geometry: margin=1in
 include-before:
 header-includes:
   - \usepackage{enumitem}
@@ -17,17 +18,10 @@ header-includes:
   - \usepackage{ulem}
   - \renewcommand{\descriptionlabel}[1]{\hspace{\labelsep}\textbf{\uline{#1}}}
 ---
+I want to spend my personal statement to briefly explain why I started from Japanese but ended up in philosophy. In high school, I was good at math and science subjects but had little interest in the humanities. Because of family pressure, however, I ended up majoring in Japanese at SISU, a pure humanities school. Its Japanese department ranks #1 in China, so most of my classmates already speaks good Japanese the day they enter college, while I started with no idea about Japanese alphabet. For the first two years, I was under great pressure just to keep up.
 
-**Areas of Interest:** My primary interests lie in the philosophy of language, metametaphysics, and epistemology. Specifically, I am interested in the what warrants attributions of linguistic meaning and mental content, vagueness, ontological commitment and metaphysical explanation, and questions surrounding self-locating belief and rationality. I am also interested in the interpretability and alignment of LLMs, particularly what mechanistic interpretability reveals about when we are warranted in attributing meaning, representation, and rationality to artificial systems. UMich is an ideal place for my graduate work because it combines rare strength in metametaphysics with exceptional faculty in the philosophy of language, epistemology, and AI.
+Given that I have no interest in Japanese right from the start, I kept trying different things. First, I tried computer science. I helped my department set up a server, did some web crawling and data analysis, and won trivial prizes. But what really interested me were frontier areas like natural language processing. These areas require systematic training in math and algorithms, but my time was exhausted by language classes. More importantly, I did not want to spend my life doing basic technical work. I grew tired of carrying out dirty works without asking why they mattered.
 
-**Previous Coursework and Experience:** During my M.A. at Brandeis, I was deeply influenced by my advisor, Eli Hirsch. Under his influence I developed interest in the relationship between meaning, interpretation, and ontological commitment. My M.A. thesis, which is my sample paper, argues against Hirsch’s metaphysical deflationism. I argue that contemporary deflationism relies on a questionable application of the metasemantic principle of interpretive charity, and that deflationary move that does not invoke this principle risks circularity.
+Then, I tried filmmaking, which is closer to the Japanese literature I was studying. It taught me a lot, but people often said that a good film or novel leaves things ambiguous and raises good questions without answering them. But I wanted good answers, not just good questions.
 
-In another term paper written for Hirsch’s seminar, I argued against Cappelen and Dever that the indexicality of the first-person pronoun is essentially irreducible for rational agents. I constructed an alternative, indexical-free language whose speakers can mimic rational agency from a third-person perspective, yet such speakers fail to satisfy the conditions for genuine rational agency.
-
-Beyond my work with Hirsch, I took a Peter Epstein’s course on mental content, graduate seminar on intentionalist and direct realist accounts of perceptual content, as well as several classes with Kate Elliott’s on causation, explanation and scientific realism.
-
-Although I have not taken coursework directly on LLM interpretability, my previous projects seems relevant: How much linguistic competence and apparently rational behavior can establish about a system’s mental content or understanding, and what further evidence an account of its internal mechanisms might provide? In addition, I had some background in computer science during my undergraduate studies. In 2020, I won Second Prize in the Asia and Pacific Mathematical Contest in Modeling, for which I implemented a neural network to predict U.S. presidential election outcomes from economic data.
-
-**On B.A. in Japanese:** My formal undergraduate coursework was irrelevant to philosophy, as my university had no philosophy department or faculty. However, I audited several philosophy-related courses, including two semesters of Introduction to Political Philosophy and a seminar on Bodin's On Sovereignty at Peking University. I also studied Ancient Greek for a year. During my undergraduate years, my philosophical interests centered on Plato and Aristotle. I still have a sustained interest in Aristotlian metaphysics.
-
-I was compelled to major in Japanese due to family reasons, despite having no personal interest in the subject. This made my first year of undergrad studies pretty hard, which affected overall GPA. Nevertheless, I got a GPA of 3.87/4.0 during my final two years during undergrad.
+Around that time, I began reading philosophy by myself. I read Plato, Aristotle, and Kant. In their work, I finally found an area that takes hard questions seriously while still aiming for a clear and rigorous answer. Looking back, the biggest change in how I see myself is that I used to think I should just be a technician who implements what other people want. But then I realized that others do not always know what is worth doing, and that I need to work those questions out for myself in a clear way rather than making them more obscure. Gradually, I came to see that many things we take for granted in everyday life, like our capacity for language, our intelligence, our ordinary ontological commitments, and our values, are far from clear and still lack satisfying answers. Working on these problems seriously is worth devoting my career to; it is what brought me to Brandeis for an M.A. in philosophy, and what now leads me to pursue a Ph.D. in Philosophy at the UMich.

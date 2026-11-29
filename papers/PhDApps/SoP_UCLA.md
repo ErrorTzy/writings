@@ -1,3 +1,11 @@
+---
+title: Statement of Purpose
+author: Zongyuan(Scott) Tang
+mainfont: FreeSerif
+CJKmainfont: Noto Serif CJK SC
+geometry: margin=1in
+---
+
 **Areas of Interest:** My primary interests are in the philosophy of language and mind, particularly metasemantics and mental content. Specifically, I am interested in the nature of meaning, mental representations and misrepresentations. I also have a strong interest in metaphysics, esp. ontological commitment and metaphysical explanation, as well as philosophical logic, particularly the philosophy of computation. I also have an additional interest in the interpretability and alignment of LLMs. UCLA is an ideal place for me, given the strong faculty in philosophy of language and mind.
 
 **Previous Coursework and Experience:** During my M.A. at Brandeis, I was deeply influenced by my advisor, Eli Hirsch. Under his influence I developed an interest in the relationship between meaning, interpretation, and ontological commitment. My M.A. thesis, which is my sample paper, argues against Hirsch’s metaphysical deflationism. I argue that Hirschian deflationism relies on a questionable application of the metasemantic principle of interpretive charity, and that the deflationary move that does not invoke this principle risks circularity.

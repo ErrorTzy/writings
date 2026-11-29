@@ -1,4 +1,23 @@
-
+---
+title: "Statement of Purpose"
+subtitle:
+author: Zongyuan(Scott) Tang
+date:
+institute:
+numbersections: false
+toc: false
+toc-title: catalog
+reference-section-title: References
+mainfont: FreeSerif
+CJKmainfont: Noto Serif CJK SC
+geometry: margin=1in
+include-before:
+header-includes:
+  - \usepackage{enumitem}
+  - \setlist[description]{style=nextline}
+  - \usepackage{ulem}
+  - \renewcommand{\descriptionlabel}[1]{\hspace{\labelsep}\textbf{\uline{#1}}}
+---
 
 **Areas of Interest:** My primary interests are in the philosophy of language and mind, particularly metasemantics and mental content, esp. questions regarding what grounds meaning and mental content, what warrants attributing them, and how both questions relate to physical or cognitive mechanisms and first-person introspection. I also have a strong interest in metaphysics, esp. ontological commitment and metaphysical explanation, as well as philosophical logic, particularly logical monism vs. pluralism. I hope to pursue these interests along with the interpretability and alignment of LLMs. OSU is one of the very few philosophy departments that has very strong faculty covering basically all of my interests. In addition, I really love OSU having a formalism vibe for doing philosophy but meanwhile also cares about methodology, which makes OSU an ideal place for me.
 
