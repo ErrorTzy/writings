@@ -3,7 +3,7 @@
 - [ ] WashU
 - [ ] Uchicago
 - [ ] UMich: letters
-- [ ] Princeton: PS Letters
+- [ ] Princeton: Letters
 - [ ] OSU
 - [ ] UCBerkley
 - [ ] UCIrving

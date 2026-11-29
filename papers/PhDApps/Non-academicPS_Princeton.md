@@ -20,7 +20,7 @@ header-includes:
 
 I want to spend my personal statement to briefly explain why I started from Japanese but ended up in philosophy. In high school, I was good at math and science but had little interest in the humanities. Because of family pressure, I majored in Japanese at SISU. Its department ranks #1 in China, so most classmates already spoke Japanese entering college, while I did not know the alphabet. For two years, I struggled just to keep up.
 
-I had no interest in Japanese, so I tried other things. First, I tried computer science, did some web crawling, data analysis and won some trivial prizes. Yet what really interested me was frontier areas like CV or NLP that demands heavy math and algorithms, while language classes left no time for them. And I grew tired of doing basic technical work without asking why it mattered.
+I had no interest in Japanese, so I tried other things. First, I tried computer science, did some web crawling, data analysis and won some trivial prizes. Yet what really interested me was frontier areas like CV or NLP that demand heavy math and algorithms, while language classes left no time for them. And I grew tired of doing basic technical work without asking why it mattered.
 
 Then I tried filmmaking, which was closer to Japanese literature. People said good films and novels leave things ambiguous and raise good questions without answering them. But I wanted good answers, not just good questions.
 
