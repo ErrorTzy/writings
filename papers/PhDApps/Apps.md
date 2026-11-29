@@ -4,3 +4,6 @@
 - [ ] Uchicago
 - [ ] UMich: letters
 - [ ] Princeton: PS Letters
+- [ ] OSU
+- [ ] UCBerkley
+- [ ] UCIrving
