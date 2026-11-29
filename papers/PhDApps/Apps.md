@@ -1,4 +1,6 @@
-- [ ] UCLA: 3 letters
-- [ ] USC:
-- [ ] WashU: 3 letters
-- [ ] Uchicago: 
+- [ ] UCLA
+- [ ] USC
+- [ ] WashU
+- [ ] Uchicago
+- [ ] UMich: letters
+- [ ] Princeton: PS Letters
