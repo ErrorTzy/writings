@@ -26,4 +26,4 @@ Brandeis (2024-2026)
 - The Art and Archaeology of Ancient Greece (Fall 2024): Grader
 - Introduction to Philosophy (Spring 2025): Course Assistant
 - Introduction to Logic (Fall 2025): Substitute Lecturer and Course Assistant
-- Mathematical Logic (Fall 2026): Grader
+- Mathematical Logic (Spring 2026): Grader
