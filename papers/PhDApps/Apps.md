@@ -1,15 +1,15 @@
-- [ ] UCLA
-- [ ] USC
+- [ ] UCLA - revision
+- [ ] USC - revision
 - [ ] WashU
 - [ ] Uchicago
-- [ ] UMich: letters
+- [ ] UMich: letters - revision
 - [ ] Princeton: Letters
 - [ ] OSU: Letters
 - [ ] UCBerkley
 - [ ] UCIrving
 - [ ] JHU: Letters
-
-- [ ] Duke
+- [ ] Duke: Letters
+- [ ] Stanford: Letters
 
 
 - [ ] UIUC (NPF)
