@@ -1,0 +1,1 @@
+Program-Specific Essay: In evaluating applications, we require transparency in how AI may have been used in the preparation of materials. Please include a document that briefly explains to what extent AI was used in these areas: writing, research, editing, and formatting. If AI was not used at all, please indicate that in your document.
