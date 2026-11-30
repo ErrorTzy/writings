@@ -1,7 +1,7 @@
 ---
-title: 'Zongyuan(Scott) Tang'
-subtitle: '<errortang234@gmail.com> | Shanghai, China'
-author: 'Zongyuan(Scott) Tang'
+title: Zongyuan(Scott) Tang
+subtitle: errortang234@gmail.com
+author:
 subject: Academic curriculum vitae
 lang: en-US
 documentclass: scrartcl
@@ -36,7 +36,7 @@ header-includes: |
 \setlength{\leftskip}{11em plus 1fil}
 ```
 
-Philosophy of mind, philosophy of language, metaphysics, and LLM interpretability and alignment.
+Philosophy of mind and language, metaphysics, philosophy of science, and LLM interpretability and alignment.
 
 ```{=latex}
 \end{flushright}

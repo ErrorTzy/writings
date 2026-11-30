@@ -6,9 +6,7 @@ CJKmainfont: Noto Serif CJK SC
 geometry: margin=1in
 ---
 
-**Areas of Interest:** My primary interests are in the philosophy of language and mind, particularly metasemantics and mental content. Specifically, I am interested in what warrants attributing meaning, representations and misrepresentations, and how such attributions relate to both physical mechanisms and first person introspection. I also have a strong interest in metaphysics, esp. metametaphysics, ontological commitment, and non-causal/scientific explanation, as well as philosophical logic, particularly logical monism vs. pluralism. I hope to pursue these interests along with the interpretability and alignment of LLMs.
-
-(I will change the content here a bit based on the faulty of the department I apply to.)
+**Areas of Interest:** My primary interests are in the philosophy of mind and language, particularly metasemantics, mental content and perceptual content, esp. what grounds these content, what warrants attributing them, and how both accounts relate to physical mechanisms and first-person introspection. I also have a strong interest in metaphysics and philosophy of science, esp. ontological commitment, scientific realism vs. anti-realism, causal & non-causal explanation. I hope to pursue these interests along with the interpretability and alignment of LLMs. Duke is an ideal place for me, given the strong faculty in philosophy of mind, cognitive neuroscience, and philosophy of science.
 
 **Previous Coursework and Experience:** During my M.A. at Brandeis, I was deeply influenced by my advisor, Eli Hirsch. Under his influence I developed interest in the relationship between meaning, interpretation, and ontological commitment. My M.A. thesis, which is my sample paper, argues against Hirsch’s metaphysical deflationism. I argue that contemporary deflationism relies on a questionable application of the metasemantic principle of interpretive charity, and that a deflationary move that does not invoke this principle risks circularity.
 
