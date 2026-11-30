@@ -2,13 +2,14 @@
 - [ ] USC
 - [ ] WashU
 - [ ] Uchicago
-- [ ] UMich: letters
-- [ ] Princeton: Letters
-- [ ] OSU: Letters
-- [ ] JHU: Letters
-- [ ] Duke: Letters
-- [ ] Stanford: Letters
-- [ ] Northwestern: Letters
+
+- [ ] UMich
+- [ ] Princeton
+- [ ] OSU
+- [ ] JHU
+- [ ] Duke
+- [ ] Stanford
+- [ ] Northwestern
 - [ ] UNC
 
 - [ ] UCBerkley
