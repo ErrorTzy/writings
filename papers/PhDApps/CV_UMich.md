@@ -1,6 +1,6 @@
 ---
-title: 'Zongyuan(Scott) Tang'
-subtitle: '<errortang234@gmail.com> | Shanghai, China'
+title: 'CV: Zongyuan(Scott) Tang'
+subtitle: 'UMich - Philosophy Ph.D. program'
 author: 'Zongyuan(Scott) Tang'
 subject: Academic curriculum vitae
 lang: en-US
