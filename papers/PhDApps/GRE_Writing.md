@@ -57,3 +57,10 @@ Paragraph 3: When fails
 Conclusion: To summarize,  the recommendation serves as a productive heuristic under specific circumstances. Yet it cannot stand as a universal rule, and we should apply this advice with careful attention to its preconditions and limits.
 
 However/Yet/Nevertheless
+
+Ideal vs Practical
+
+Taken ideally, the recommendation is highly plausible. Critics may contend that
+Although this idea sounds appealing in theory, it fails as a practical prescription for actual practice. 
+Second, ...
+To summarize, the suggestion indeed articulates the ultimate goal of *some practice*, namely,. However, reality is more chaotic and messy than idealized situation. There is no doubt that we should aim at the ideal. Yet, it is also dangerous to demand the instructors to always follow the ideal rule and neglect the reality. 
