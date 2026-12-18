@@ -28,7 +28,7 @@ header-includes: |
 
 **Brandeis University** \hfill{} M.A. in Philosophy, 2024-2026
 
-0
+																															 0
 **Shanghai International Studies University** \hfill{} B.A. in Japanese, 2019-2023
 
 # Research Interests
