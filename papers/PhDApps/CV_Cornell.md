@@ -36,7 +36,7 @@ header-includes: |
 \setlength{\leftskip}{11em plus 1fil}
 ```
 
-Philosophy of language, philosophy of mind, epistemology, metaphysics, and LLM interpretability and alignment.
+Philosophy of language, philosophy of mind, epistemology and metaphysics
 
 ```{=latex}
 \end{flushright}
