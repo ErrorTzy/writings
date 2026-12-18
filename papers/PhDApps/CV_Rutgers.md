@@ -22,11 +22,13 @@ header-includes: |
   \pagestyle{empty}
   \AtBeginDocument{\setlength{\parfillskip}{0pt plus 1fil}}
 ---
-
-# Education
+-+3
+.10
+-2# Education
 
 **Brandeis University** \hfill{} M.A. in Philosophy, 2024-2026
 
+0
 **Shanghai International Studies University** \hfill{} B.A. in Japanese, 2019-2023
 
 # Research Interests
