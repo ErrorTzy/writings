@@ -16,6 +16,7 @@ header-includes:
   - \setlist[description]{style=nextline}
   - \usepackage{ulem}
   - \renewcommand{\descriptionlabel}[1]{\hspace{\labelsep}\textbf{\uline{#1}}}
+monofont:
 ---
 ## Intro
 
