@@ -133,16 +133,18 @@ var init_pathUtils = __esm({
 });
 
 // src/pandoc/core/args/bundledSyntax.ts
-function resolveBundledSyntax(from2, filters, extraArgs, variables) {
+function resolveBundledSyntax(from2, filters, extraArgs, variables, source) {
   const markdown = /^markdown((?:[+-].*)?)$/.exec(from2);
   if (!markdown) return { reader: from2, filters, extraArgs };
   const extraFilters = readLuaFilterArgs(extraArgs);
   const configured = /* @__PURE__ */ new Set([...filters, ...extraFilters]);
   const bundled = renderExportTemplates(BUNDLED_SYNTAX_FILTERS, variables);
-  const resolved = [...filters];
+  const hasOtherFilters = filters.some((filter) => filter && !bundled.includes(filter));
+  const unused = source === void 0 || hasOtherFilters ? [] : findUnusedFilters(bundled, source, from2);
+  const resolved = filters.filter((filter) => !unused.includes(filter));
   const resolvedExtraArgs = [...extraArgs];
   for (const [index2, filter] of bundled.entries()) {
-    if (configured.has(filter)) continue;
+    if (configured.has(filter) || unused.includes(filter)) continue;
     if (bundled.slice(0, index2).some((value) => extraFilters.includes(value))) {
       resolvedExtraArgs.push("--lua-filter", filter);
       continue;
@@ -155,6 +157,16 @@ function resolveBundledSyntax(from2, filters, extraArgs, variables) {
     filters: resolved,
     extraArgs: resolvedExtraArgs
   };
+}
+function findUnusedFilters([fencedDivs, customLabels], source, from2) {
+  return [
+    ...mayHaveDivs(source, from2) ? [] : [fencedDivs],
+    ...source.includes("{::") ? [] : [customLabels]
+  ];
+}
+function mayHaveDivs(source, from2) {
+  const readsCalloutsAsDivs = from2.includes("+alerts");
+  return /:::|<div/i.test(source) || readsCalloutsAsDivs && source.includes("[!");
 }
 function readLuaFilterArgs(args) {
   const filters = [];
@@ -498,15 +510,17 @@ function buildPandocProfileArgs(request2) {
   const effectiveVariables = variablesForProfile(profile2, request2.variables);
   const to2 = renderExportTemplate(profile2.to, effectiveVariables);
   const from2 = renderExportTemplate((_a4 = profile2.from) != null ? _a4 : effectiveVariables.fromFormat, effectiveVariables);
+  const inputPath = renderExportTemplate((_b2 = profile2.inputPath) != null ? _b2 : "${currentPath}", effectiveVariables);
   const extraArgs = renderExportTemplates(splitProfileOutput(profile2).extraArgs, effectiveVariables);
   const { reader, filters, extraArgs: resolvedExtraArgs } = resolveBundledSyntax(
     from2,
     renderExportTemplates(profile2.luaFilters, effectiveVariables),
     extraArgs,
-    effectiveVariables
+    effectiveVariables,
+    inputPath === effectiveVariables.currentPath ? request2.source : void 0
   );
   const args = [
-    renderExportTemplate((_b2 = profile2.inputPath) != null ? _b2 : "${currentPath}", effectiveVariables),
+    inputPath,
     "-f",
     reader,
     "-t",
@@ -554,10 +568,10 @@ var init_profileArgs = __esm({
 });
 
 // src/pandoc/core/args/commandLine.ts
-function buildCommandLine(profile2, variables, { os }) {
+function buildCommandLine(profile2, variables, { os }, source) {
   if (profile2.type === "custom") return renderExportTemplate(profile2.commandTemplate, variables);
   const isWindows = os === "windows";
-  return [isWindows ? "pandoc.exe" : "pandoc", ...buildPandocProfileArgs({ profile: profile2, variables })].map(isWindows ? quoteForWindows : quoteForPosix).join(" ");
+  return [isWindows ? "pandoc.exe" : "pandoc", ...buildPandocProfileArgs({ profile: profile2, variables, source })].map(isWindows ? quoteForWindows : quoteForPosix).join(" ");
 }
 function quoteForPosix(token) {
   if (token && !/[\s"'\\$`&|;<>()[\]{}*?#~!]/.test(token)) return token;
@@ -3389,6 +3403,19 @@ var init_exportPlan = __esm({
   }
 });
 
+// src/pandoc/core/export/noteSource.ts
+async function readNoteSource(system, path6) {
+  try {
+    return await system.readText(path6);
+  } catch (e) {
+    return void 0;
+  }
+}
+var init_noteSource = __esm({
+  "src/pandoc/core/export/noteSource.ts"() {
+  }
+});
+
 // src/pandoc/core/export/exportWorkflow.ts
 function toExportResult(result, outputPath) {
   if (result.ok) return { ok: true, outputPath };
@@ -3401,6 +3428,7 @@ var init_exportWorkflow = __esm({
     init_pandocCall();
     init_template();
     init_exportPlan();
+    init_noteSource();
     NO_SHELL_PREVIEW = "Presets with a shell command have no preview.";
     EXPORT_CANCELLED = "Export cancelled.";
     PandocExportWorkflowService = class {
@@ -3450,16 +3478,17 @@ var init_exportWorkflow = __esm({
         const result = await runPandoc(system, args, { pandocPath: settings.pandocPath, env, signal });
         return toExportResult(result, outputPath);
       }
-      runProfile(profile2, { variables, env }, outputPath, signal) {
+      async runProfile(profile2, { variables, env }, outputPath, signal) {
         const { settings, system } = this.config;
         const cwd = variables.currentDir;
         if (profile2.type === "pandoc") {
-          const args = buildPandocProfileArgs({ profile: profile2, variables, outputPath });
+          const source = await readNoteSource(system, variables.currentPath);
+          const args = buildPandocProfileArgs({ profile: profile2, variables, outputPath, source });
           return runPandoc(system, args, { pandocPath: settings.pandocPath, env, cwd, signal });
         }
         if (profile2.shell !== true) {
           const error2 = "The shell command of this preset is not enabled.";
-          return Promise.resolve({ ok: false, stdout: "", stderr: "", error: error2 });
+          return { ok: false, stdout: "", stderr: "", error: error2 };
         }
         return system.runShell({
           command: renderExportTemplate(profile2.commandTemplate, variables),
@@ -3529,7 +3558,8 @@ var init_exportController = __esm({
         return this.config.createTemplateContext(resolveRequestedOutputPath(this.request()));
       }
       commandLine() {
-        return buildCommandLine(this.request().profile, this.templateContext().variables, this.config.platform);
+        const { platform, source } = this.config;
+        return buildCommandLine(this.request().profile, this.templateContext().variables, platform, source);
       }
       validationIssues() {
         return this.presets.validateSelected(this.config.catalog, templateVariableNames(this.templateContext()));
@@ -3922,6 +3952,7 @@ var init_core = __esm({
     init_exportNotices();
     init_exportPlan();
     init_exportWorkflow();
+    init_noteSource();
     init_variables();
     init_pandocCall();
     init_presetManager();
@@ -225017,7 +225048,11 @@ var PandocExportModal = class extends import_obsidian45.Modal {
     this.modalEl.addClass("pem-pandoc-export-preview-modal");
     this.titleEl.setText("Export with pandoc");
     this.contentEl.createEl("p", { text: "Loading pandoc options..." });
-    void loadPandocCatalog(this.plugin, this.dependencies).then((catalog) => {
+    void Promise.all([
+      loadPandocCatalog(this.plugin, this.dependencies),
+      readNoteSource(this.dependencies.system, getFullPath(this.app, this.currentFile.path))
+    ]).then(([catalog, source]) => {
+      this.source = source;
       if (!this.isClosed) this.renderContent(catalog);
     });
   }
@@ -225065,6 +225100,7 @@ var PandocExportModal = class extends import_obsidian45.Modal {
       initialProfileId: (_a4 = selectExportProfile(this.settings)) == null ? void 0 : _a4.id,
       catalog,
       currentFile: this.currentFile,
+      source: this.source,
       outputFolder: getDefaultOutputFolder(this.app, this.settings, this.currentFile.path),
       platform: system.platform(),
       notices: obsidianPandocNotices,
